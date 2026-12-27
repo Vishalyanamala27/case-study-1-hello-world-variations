@@ -46,11 +46,11 @@ start page, a tap game, a quiz and swipe cards.
 
 ## 📱 The Three Applications
 
-| Icon | App | Layout technique | Theme | Package |
-| :---: | --- | --- | :---: | --- |
-| <img src="docs/icon-linearlayout.png" width="64" height="64" alt="LinearLayout app icon" /> | [**HelloWorldLinearLayout**](HelloWorldLinearLayout/) | LinearLayout — vertical stacking, `gravity`, `layout_weight` | Indigo → Violet | `module1.casestudy1.helloworldlinear` |
-| <img src="docs/icon-relativelayout.png" width="64" height="64" alt="RelativeLayout app icon" /> | [**HelloWorldRelativeLayout**](HelloWorldRelativeLayout/) | RelativeLayout — position relative to parent & siblings | Cyan → Blue | `module1.casestudy1.helloworldrelative` |
-| <img src="docs/icon-constraintlayout.png" width="64" height="64" alt="ConstraintLayout app icon" /> | [**HelloWorldConstraintLayout**](HelloWorldConstraintLayout/) | ConstraintLayout — flat hierarchy, constraints on every side | Orange → Pink | `module1.casestudy1.helloworldconstraint` |
+| Icon | App | Layout technique | Theme |
+| :---: | --- | --- | :---: |
+| <img src="docs/icon-linearlayout.png" width="64" height="64" alt="LinearLayout app icon" /> | [**HelloWorldLinearLayout**](HelloWorldLinearLayout/) | LinearLayout — vertical stacking, `gravity`, `layout_weight` | Indigo → Violet |
+| <img src="docs/icon-relativelayout.png" width="64" height="64" alt="RelativeLayout app icon" /> | [**HelloWorldRelativeLayout**](HelloWorldRelativeLayout/) | RelativeLayout — position relative to parent & siblings | Cyan → Blue |
+| <img src="docs/icon-constraintlayout.png" width="64" height="64" alt="ConstraintLayout app icon" /> | [**HelloWorldConstraintLayout**](HelloWorldConstraintLayout/) | ConstraintLayout — flat hierarchy, constraints on every side | Orange → Pink |
 
 > The three apps share the same flow and features. What changes is **how every
 > screen is arranged** — each app's layouts are written in its own technique,
